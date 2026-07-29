@@ -8,6 +8,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/mehtanish/DSA/tree/master/0001-two-sum) |
 | [0004-median-of-two-sorted-arrays](https://github.com/mehtanish/DSA/tree/master/0004-median-of-two-sorted-arrays) |
+| [0088-merge-sorted-array](https://github.com/mehtanish/DSA/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/mehtanish/DSA/tree/master/0268-missing-number) |
 ## Hash Table
 |  |
@@ -45,9 +46,14 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Sorting
 |  |
 | ------- |
+| [0088-merge-sorted-array](https://github.com/mehtanish/DSA/tree/master/0088-merge-sorted-array) |
 | [0268-missing-number](https://github.com/mehtanish/DSA/tree/master/0268-missing-number) |
 ## Recursion
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/mehtanish/DSA/tree/master/0050-powx-n) |
+## Two Pointers
+|  |
+| ------- |
+| [0088-merge-sorted-array](https://github.com/mehtanish/DSA/tree/master/0088-merge-sorted-array) |
 <!---LeetCode Topics End-->
