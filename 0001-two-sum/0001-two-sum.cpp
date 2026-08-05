@@ -1,17 +1,16 @@
-#include <bits/stdc++.h>
-using namespace std;
-
 class Solution {
 public:
-    vector<int> twoSum(vector<int>& nums, int target) {
-        unordered_map<int, int> mp; // value -> index
-        for (int i = 0; i < nums.size(); i++) {
-            int complement = target - nums[i];
-            if (mp.find(complement) != mp.end()) {
-                return {mp[complement], i};
+    vector<int> twoSum(vector<int>& a, int target) {
+        vector<int> b;
+        
+        for(int i=0; i<a.size(); i++){
+            for(int j=i+1; j<a.size(); j++){
+                if(a[i]+a[j]==target){
+                    b.push_back(i);
+                    b.push_back(j);
+                }
             }
-            mp[nums[i]] = i;
         }
-        return {};
+        return b;
     }
 };
