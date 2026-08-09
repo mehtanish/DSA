@@ -57,6 +57,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0066-plus-one](https://github.com/mehtanish/DSA/tree/master/0066-plus-one) |
 | [0268-missing-number](https://github.com/mehtanish/DSA/tree/master/0268-missing-number) |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/mehtanish/DSA/tree/master/1025-divisor-game) |
 ## Bit Manipulation
 |  |
 | ------- |
@@ -82,6 +83,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/mehtanish/DSA/tree/master/1025-divisor-game) |
 ## Minimax
 |  |
 | ------- |
@@ -90,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
+| [1025-divisor-game](https://github.com/mehtanish/DSA/tree/master/1025-divisor-game) |
 ## Zero-Sum Game
 |  |
 | ------- |
@@ -98,4 +101,12 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/mehtanish/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
+## Brainteaser
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/mehtanish/DSA/tree/master/1025-divisor-game) |
+## Impartial Game
+|  |
+| ------- |
+| [1025-divisor-game](https://github.com/mehtanish/DSA/tree/master/1025-divisor-game) |
 <!---LeetCode Topics End-->
