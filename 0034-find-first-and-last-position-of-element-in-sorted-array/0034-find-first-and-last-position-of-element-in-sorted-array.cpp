@@ -5,7 +5,7 @@ public:
         int first = -1;
         int last = -1;
 
-        // Find first occurrence
+        
         int l = 0;
         int h = nums.size() - 1;
 
@@ -14,7 +14,7 @@ public:
 
             if (nums[mid] == target) {
                 first = mid;
-                h = mid - 1;   // search left
+                h = mid - 1;   
             }
             else if (nums[mid] < target) {
                 l = mid + 1;
@@ -24,7 +24,7 @@ public:
             }
         }
 
-        // Find last occurrence
+       
         l = 0;
         h = nums.size() - 1;
 
@@ -33,7 +33,7 @@ public:
 
             if (nums[mid] == target) {
                 last = mid;
-                l = mid + 1;   // search right
+                l = mid + 1;  
             }
             else if (nums[mid] < target) {
                 l = mid + 1;
