@@ -18,6 +18,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/mehtanish/DSA/tree/master/0088-merge-sorted-array) |
 | [0153-find-minimum-in-rotated-sorted-array](https://github.com/mehtanish/DSA/tree/master/0153-find-minimum-in-rotated-sorted-array) |
 | [0169-majority-element](https://github.com/mehtanish/DSA/tree/master/0169-majority-element) |
+| [0189-rotate-array](https://github.com/mehtanish/DSA/tree/master/0189-rotate-array) |
 | [0217-contains-duplicate](https://github.com/mehtanish/DSA/tree/master/0217-contains-duplicate) |
 | [0229-majority-element-ii](https://github.com/mehtanish/DSA/tree/master/0229-majority-element-ii) |
 | [0268-missing-number](https://github.com/mehtanish/DSA/tree/master/0268-missing-number) |
@@ -89,6 +90,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/mehtanish/DSA/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/mehtanish/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mehtanish/DSA/tree/master/0066-plus-one) |
+| [0189-rotate-array](https://github.com/mehtanish/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/mehtanish/DSA/tree/master/0268-missing-number) |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/mehtanish/DSA/tree/master/1025-divisor-game) |
@@ -123,6 +125,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0088-merge-sorted-array](https://github.com/mehtanish/DSA/tree/master/0088-merge-sorted-array) |
 | [0125-valid-palindrome](https://github.com/mehtanish/DSA/tree/master/0125-valid-palindrome) |
 | [0151-reverse-words-in-a-string](https://github.com/mehtanish/DSA/tree/master/0151-reverse-words-in-a-string) |
+| [0189-rotate-array](https://github.com/mehtanish/DSA/tree/master/0189-rotate-array) |
 | [0283-move-zeroes](https://github.com/mehtanish/DSA/tree/master/0283-move-zeroes) |
 | [0344-reverse-string](https://github.com/mehtanish/DSA/tree/master/0344-reverse-string) |
 | [0349-intersection-of-two-arrays](https://github.com/mehtanish/DSA/tree/master/0349-intersection-of-two-arrays) |
