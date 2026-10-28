@@ -93,6 +93,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/mehtanish/DSA/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/mehtanish/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mehtanish/DSA/tree/master/0066-plus-one) |
+| [0172-factorial-trailing-zeroes](https://github.com/mehtanish/DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/mehtanish/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/mehtanish/DSA/tree/master/0268-missing-number) |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
