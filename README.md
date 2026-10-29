@@ -30,6 +30,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/mehtanish/DSA/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mehtanish/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0485-max-consecutive-ones](https://github.com/mehtanish/DSA/tree/master/0485-max-consecutive-ones) |
+| [0506-relative-ranks](https://github.com/mehtanish/DSA/tree/master/0506-relative-ranks) |
 | [0704-binary-search](https://github.com/mehtanish/DSA/tree/master/0704-binary-search) |
 | [0744-find-smallest-letter-greater-than-target](https://github.com/mehtanish/DSA/tree/master/0744-find-smallest-letter-greater-than-target) |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
@@ -119,6 +120,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/mehtanish/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/mehtanish/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/mehtanish/DSA/tree/master/0414-third-maximum-number) |
+| [0506-relative-ranks](https://github.com/mehtanish/DSA/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/mehtanish/DSA/tree/master/0912-sort-an-array) |
 ## Recursion
 |  |
@@ -182,6 +184,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0215-kth-largest-element-in-an-array](https://github.com/mehtanish/DSA/tree/master/0215-kth-largest-element-in-an-array) |
+| [0506-relative-ranks](https://github.com/mehtanish/DSA/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/mehtanish/DSA/tree/master/0912-sort-an-array) |
 ## Merge Sort
 |  |
