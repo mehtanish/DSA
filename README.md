@@ -32,6 +32,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0414-third-maximum-number](https://github.com/mehtanish/DSA/tree/master/0414-third-maximum-number) |
 | [0448-find-all-numbers-disappeared-in-an-array](https://github.com/mehtanish/DSA/tree/master/0448-find-all-numbers-disappeared-in-an-array) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mehtanish/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mehtanish/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0485-max-consecutive-ones](https://github.com/mehtanish/DSA/tree/master/0485-max-consecutive-ones) |
 | [0506-relative-ranks](https://github.com/mehtanish/DSA/tree/master/0506-relative-ranks) |
 | [0704-binary-search](https://github.com/mehtanish/DSA/tree/master/0704-binary-search) |
@@ -111,6 +112,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0189-rotate-array](https://github.com/mehtanish/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/mehtanish/DSA/tree/master/0268-missing-number) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mehtanish/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mehtanish/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/mehtanish/DSA/tree/master/1025-divisor-game) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/mehtanish/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
@@ -134,6 +136,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0349-intersection-of-two-arrays](https://github.com/mehtanish/DSA/tree/master/0349-intersection-of-two-arrays) |
 | [0350-intersection-of-two-arrays-ii](https://github.com/mehtanish/DSA/tree/master/0350-intersection-of-two-arrays-ii) |
 | [0414-third-maximum-number](https://github.com/mehtanish/DSA/tree/master/0414-third-maximum-number) |
+| [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mehtanish/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0506-relative-ranks](https://github.com/mehtanish/DSA/tree/master/0506-relative-ranks) |
 | [0912-sort-an-array](https://github.com/mehtanish/DSA/tree/master/0912-sort-an-array) |
 ## Recursion
