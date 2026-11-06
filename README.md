@@ -159,6 +159,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Recursion
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/mehtanish/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0050-powx-n](https://github.com/mehtanish/DSA/tree/master/0050-powx-n) |
 | [0206-reverse-linked-list](https://github.com/mehtanish/DSA/tree/master/0206-reverse-linked-list) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/mehtanish/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
@@ -326,6 +327,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Linked List
 |  |
 | ------- |
+| [0021-merge-two-sorted-lists](https://github.com/mehtanish/DSA/tree/master/0021-merge-two-sorted-lists) |
 | [0083-remove-duplicates-from-sorted-list](https://github.com/mehtanish/DSA/tree/master/0083-remove-duplicates-from-sorted-list) |
 | [0206-reverse-linked-list](https://github.com/mehtanish/DSA/tree/master/0206-reverse-linked-list) |
 | [0876-middle-of-the-linked-list](https://github.com/mehtanish/DSA/tree/master/0876-middle-of-the-linked-list) |
