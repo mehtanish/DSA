@@ -123,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0009-palindrome-number](https://github.com/mehtanish/DSA/tree/master/0009-palindrome-number) |
 | [0012-integer-to-roman](https://github.com/mehtanish/DSA/tree/master/0012-integer-to-roman) |
 | [0013-roman-to-integer](https://github.com/mehtanish/DSA/tree/master/0013-roman-to-integer) |
+| [0029-divide-two-integers](https://github.com/mehtanish/DSA/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/mehtanish/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mehtanish/DSA/tree/master/0066-plus-one) |
 | [0172-factorial-trailing-zeroes](https://github.com/mehtanish/DSA/tree/master/0172-factorial-trailing-zeroes) |
@@ -138,6 +139,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Bit Manipulation
 |  |
 | ------- |
+| [0029-divide-two-integers](https://github.com/mehtanish/DSA/tree/master/0029-divide-two-integers) |
 | [0268-missing-number](https://github.com/mehtanish/DSA/tree/master/0268-missing-number) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/mehtanish/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 ## Sorting
