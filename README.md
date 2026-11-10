@@ -92,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/mehtanish/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0389-find-the-difference](https://github.com/mehtanish/DSA/tree/master/0389-find-the-difference) |
 | [0392-is-subsequence](https://github.com/mehtanish/DSA/tree/master/0392-is-subsequence) |
+| [0412-fizz-buzz](https://github.com/mehtanish/DSA/tree/master/0412-fizz-buzz) |
 | [1047-remove-all-adjacent-duplicates-in-string](https://github.com/mehtanish/DSA/tree/master/1047-remove-all-adjacent-duplicates-in-string) |
 | [3498-reverse-degree-of-a-string](https://github.com/mehtanish/DSA/tree/master/3498-reverse-degree-of-a-string) |
 ## Sliding Window
@@ -142,6 +143,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0172-factorial-trailing-zeroes](https://github.com/mehtanish/DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/mehtanish/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/mehtanish/DSA/tree/master/0268-missing-number) |
+| [0412-fizz-buzz](https://github.com/mehtanish/DSA/tree/master/0412-fizz-buzz) |
 | [0453-minimum-moves-to-equal-array-elements](https://github.com/mehtanish/DSA/tree/master/0453-minimum-moves-to-equal-array-elements) |
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mehtanish/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
@@ -320,6 +322,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Simulation
 |  |
 | ------- |
+| [0412-fizz-buzz](https://github.com/mehtanish/DSA/tree/master/0412-fizz-buzz) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/mehtanish/DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/mehtanish/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3498-reverse-degree-of-a-string](https://github.com/mehtanish/DSA/tree/master/3498-reverse-degree-of-a-string) |
