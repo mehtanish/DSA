@@ -134,6 +134,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0029-divide-two-integers](https://github.com/mehtanish/DSA/tree/master/0029-divide-two-integers) |
 | [0050-powx-n](https://github.com/mehtanish/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mehtanish/DSA/tree/master/0066-plus-one) |
+| [0070-climbing-stairs](https://github.com/mehtanish/DSA/tree/master/0070-climbing-stairs) |
 | [0172-factorial-trailing-zeroes](https://github.com/mehtanish/DSA/tree/master/0172-factorial-trailing-zeroes) |
 | [0189-rotate-array](https://github.com/mehtanish/DSA/tree/master/0189-rotate-array) |
 | [0268-missing-number](https://github.com/mehtanish/DSA/tree/master/0268-missing-number) |
@@ -205,6 +206,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Dynamic Programming
 |  |
 | ------- |
+| [0070-climbing-stairs](https://github.com/mehtanish/DSA/tree/master/0070-climbing-stairs) |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/mehtanish/DSA/tree/master/1025-divisor-game) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/mehtanish/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -371,4 +373,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/mehtanish/DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
+## Memoization
+|  |
+| ------- |
+| [0070-climbing-stairs](https://github.com/mehtanish/DSA/tree/master/0070-climbing-stairs) |
 <!---LeetCode Topics End-->
