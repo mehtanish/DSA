@@ -2,7 +2,7 @@
 class Solution {
 public:
     vector<int> findErrorNums(vector<int>& nums) {
-        unordered_map<int, int> count;
+        map<int, int> count;
         for (int x : nums) {
             count[x]++;
         }
