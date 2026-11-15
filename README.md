@@ -49,6 +49,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/mehtanish/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mehtanish/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1480-running-sum-of-1d-array](https://github.com/mehtanish/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mehtanish/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1606-find-servers-that-handled-most-number-of-requests](https://github.com/mehtanish/DSA/tree/master/1606-find-servers-that-handled-most-number-of-requests) |
 | [1882-process-tasks-using-servers](https://github.com/mehtanish/DSA/tree/master/1882-process-tasks-using-servers) |
 | [1991-find-the-middle-index-in-array](https://github.com/mehtanish/DSA/tree/master/1991-find-the-middle-index-in-array) |
@@ -163,6 +164,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0462-minimum-moves-to-equal-array-elements-ii](https://github.com/mehtanish/DSA/tree/master/0462-minimum-moves-to-equal-array-elements-ii) |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/mehtanish/DSA/tree/master/1025-divisor-game) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mehtanish/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3304-find-the-k-th-character-in-string-game-i](https://github.com/mehtanish/DSA/tree/master/3304-find-the-k-th-character-in-string-game-i) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/mehtanish/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3736-minimum-moves-to-equal-array-elements-iii](https://github.com/mehtanish/DSA/tree/master/3736-minimum-moves-to-equal-array-elements-iii) |
@@ -238,6 +240,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0392-is-subsequence](https://github.com/mehtanish/DSA/tree/master/0392-is-subsequence) |
 | [0877-stone-game](https://github.com/mehtanish/DSA/tree/master/0877-stone-game) |
 | [1025-divisor-game](https://github.com/mehtanish/DSA/tree/master/1025-divisor-game) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mehtanish/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/mehtanish/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
 | [3693-climbing-stairs-ii](https://github.com/mehtanish/DSA/tree/master/3693-climbing-stairs-ii) |
 ## Minimax
@@ -272,6 +275,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1480-running-sum-of-1d-array](https://github.com/mehtanish/DSA/tree/master/1480-running-sum-of-1d-array) |
+| [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mehtanish/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1991-find-the-middle-index-in-array](https://github.com/mehtanish/DSA/tree/master/1991-find-the-middle-index-in-array) |
 | [3364-minimum-positive-sum-subarray](https://github.com/mehtanish/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 ## Interactive
