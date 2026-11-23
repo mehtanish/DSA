@@ -58,6 +58,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1882-process-tasks-using-servers](https://github.com/mehtanish/DSA/tree/master/1882-process-tasks-using-servers) |
 | [1991-find-the-middle-index-in-array](https://github.com/mehtanish/DSA/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mehtanish/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
+| [2404-most-frequent-even-element](https://github.com/mehtanish/DSA/tree/master/2404-most-frequent-even-element) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mehtanish/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/mehtanish/DSA/tree/master/2747-count-zero-request-servers) |
 | [3041-maximize-consecutive-elements-in-an-array-after-modification](https://github.com/mehtanish/DSA/tree/master/3041-maximize-consecutive-elements-in-an-array-after-modification) |
@@ -91,6 +92,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/mehtanish/DSA/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/mehtanish/DSA/tree/master/0500-keyboard-row) |
 | [0645-set-mismatch](https://github.com/mehtanish/DSA/tree/master/0645-set-mismatch) |
+| [2404-most-frequent-even-element](https://github.com/mehtanish/DSA/tree/master/2404-most-frequent-even-element) |
 | [2747-count-zero-request-servers](https://github.com/mehtanish/DSA/tree/master/2747-count-zero-request-servers) |
 | [3331-find-subtree-sizes-after-changes](https://github.com/mehtanish/DSA/tree/master/3331-find-subtree-sizes-after-changes) |
 | [3505-minimum-operations-to-make-elements-within-k-subarrays-equal](https://github.com/mehtanish/DSA/tree/master/3505-minimum-operations-to-make-elements-within-k-subarrays-equal) |
@@ -335,6 +337,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/mehtanish/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/mehtanish/DSA/tree/master/0912-sort-an-array) |
 | [1267-count-servers-that-communicate](https://github.com/mehtanish/DSA/tree/master/1267-count-servers-that-communicate) |
+| [2404-most-frequent-even-element](https://github.com/mehtanish/DSA/tree/master/2404-most-frequent-even-element) |
 ## Boyer–Moore Majority Vote Algorithm
 |  |
 | ------- |
