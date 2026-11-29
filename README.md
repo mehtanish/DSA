@@ -478,6 +478,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [1267-count-servers-that-communicate](https://github.com/mehtanish/DSA/tree/master/1267-count-servers-that-communicate) |
+| [2076-process-restricted-friend-requests](https://github.com/mehtanish/DSA/tree/master/2076-process-restricted-friend-requests) |
 ## Ordered Set
 |  |
 | ------- |
@@ -530,4 +531,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0039-combination-sum](https://github.com/mehtanish/DSA/tree/master/0039-combination-sum) |
 | [0257-binary-tree-paths](https://github.com/mehtanish/DSA/tree/master/0257-binary-tree-paths) |
+## Graph Theory
+|  |
+| ------- |
+| [2076-process-restricted-friend-requests](https://github.com/mehtanish/DSA/tree/master/2076-process-restricted-friend-requests) |
 <!---LeetCode Topics End-->
