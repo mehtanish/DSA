@@ -62,6 +62,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1991-find-the-middle-index-in-array](https://github.com/mehtanish/DSA/tree/master/1991-find-the-middle-index-in-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mehtanish/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mehtanish/DSA/tree/master/2097-valid-arrangement-of-pairs) |
+| [2256-minimum-average-difference](https://github.com/mehtanish/DSA/tree/master/2256-minimum-average-difference) |
 | [2404-most-frequent-even-element](https://github.com/mehtanish/DSA/tree/master/2404-most-frequent-even-element) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mehtanish/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [2747-count-zero-request-servers](https://github.com/mehtanish/DSA/tree/master/2747-count-zero-request-servers) |
@@ -327,6 +328,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1480-running-sum-of-1d-array](https://github.com/mehtanish/DSA/tree/master/1480-running-sum-of-1d-array) |
 | [1524-number-of-sub-arrays-with-odd-sum](https://github.com/mehtanish/DSA/tree/master/1524-number-of-sub-arrays-with-odd-sum) |
 | [1991-find-the-middle-index-in-array](https://github.com/mehtanish/DSA/tree/master/1991-find-the-middle-index-in-array) |
+| [2256-minimum-average-difference](https://github.com/mehtanish/DSA/tree/master/2256-minimum-average-difference) |
 | [3364-minimum-positive-sum-subarray](https://github.com/mehtanish/DSA/tree/master/3364-minimum-positive-sum-subarray) |
 ## Interactive
 |  |
