@@ -17,8 +17,26 @@ public:
 
         return dp[curr][prev+1]=max(take, nottake);
     }
+
+    int solvetab(int n, vector<int>& arr) {
+        vector<vector<int>> dp(n+1,vector<int>(n+1,0));
+       
+       for(int curr=n-1;curr>=0;curr--){
+        for(int prev= curr-1;prev>=-1;prev--){
+            int take = 0;
+        if (prev == -1 || arr[curr] > arr[prev]) {
+            take = 1 +dp[curr + 1][curr+1];
+        }
+
+        int nottake = 0 + dp[curr + 1][prev+1];
+        dp[curr][prev+1]=max(take,nottake);
+        }
+       }
+       return dp[0][0];
+    }
+       
     int lengthOfLIS(vector<int>& nums) {
-        vector<vector<int>> dp(nums.size(),vector<int>(nums.size()+1,-1));
-        return solve(nums.size(), nums, 0, -1,dp);
+        // vector<vector<int>> dp(nums.size(),vector<int>(nums.size()+1,-1));
+        return solvetab(nums.size(), nums);
     }
 };
