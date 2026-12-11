@@ -23,6 +23,24 @@ public:
         return dp[i][j]=ans;
      }
 
+      int solve(string &a , string &b, int i , int j ){
+        vector<vector<int>> dp(a.length()+1,vector<int>(b.length()+1,0));
+
+        for(int i = a.length();i<0;i--){
+           for(int j= b.length();j<0;j--){
+            int  ans =0;
+        if(a[i]==b[j]){
+            ans=1+dp[i+1][j+1];
+        }
+        else{
+            ans= max(dp[i+1][j],dp[j+1][i]);
+        }
+           }
+
+        }
+        return dp[i][j];
+      }
+
     int longestCommonSubsequence(string text1, string text2) {
       vector<vector<int>> dp(text1.length(),vector<int>(text2.length(),-1));
       return solve(text1,text2,0,0,dp);
