@@ -45,6 +45,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0496-next-greater-element-i](https://github.com/mehtanish/DSA/tree/master/0496-next-greater-element-i) |
 | [0500-keyboard-row](https://github.com/mehtanish/DSA/tree/master/0500-keyboard-row) |
 | [0506-relative-ranks](https://github.com/mehtanish/DSA/tree/master/0506-relative-ranks) |
+| [0605-can-place-flowers](https://github.com/mehtanish/DSA/tree/master/0605-can-place-flowers) |
 | [0645-set-mismatch](https://github.com/mehtanish/DSA/tree/master/0645-set-mismatch) |
 | [0704-binary-search](https://github.com/mehtanish/DSA/tree/master/0704-binary-search) |
 | [0724-find-pivot-index](https://github.com/mehtanish/DSA/tree/master/0724-find-pivot-index) |
@@ -561,6 +562,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Greedy
 |  |
 | ------- |
+| [0605-can-place-flowers](https://github.com/mehtanish/DSA/tree/master/0605-can-place-flowers) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mehtanish/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
 | [3732-maximum-product-of-three-elements-after-one-replacement](https://github.com/mehtanish/DSA/tree/master/3732-maximum-product-of-three-elements-after-one-replacement) |
 | [3789-minimum-cost-to-acquire-required-items](https://github.com/mehtanish/DSA/tree/master/3789-minimum-cost-to-acquire-required-items) |
