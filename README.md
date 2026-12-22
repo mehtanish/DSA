@@ -216,6 +216,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0050-powx-n](https://github.com/mehtanish/DSA/tree/master/0050-powx-n) |
 | [0066-plus-one](https://github.com/mehtanish/DSA/tree/master/0066-plus-one) |
 | [0070-climbing-stairs](https://github.com/mehtanish/DSA/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/mehtanish/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0168-excel-sheet-column-title](https://github.com/mehtanish/DSA/tree/master/0168-excel-sheet-column-title) |
 | [0171-excel-sheet-column-number](https://github.com/mehtanish/DSA/tree/master/0171-excel-sheet-column-number) |
 | [0172-factorial-trailing-zeroes](https://github.com/mehtanish/DSA/tree/master/0172-factorial-trailing-zeroes) |
@@ -323,6 +324,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0070-climbing-stairs](https://github.com/mehtanish/DSA/tree/master/0070-climbing-stairs) |
+| [0096-unique-binary-search-trees](https://github.com/mehtanish/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0300-longest-increasing-subsequence](https://github.com/mehtanish/DSA/tree/master/0300-longest-increasing-subsequence) |
 | [0392-is-subsequence](https://github.com/mehtanish/DSA/tree/master/0392-is-subsequence) |
 | [0509-fibonacci-number](https://github.com/mehtanish/DSA/tree/master/0509-fibonacci-number) |
@@ -488,6 +490,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mehtanish/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/mehtanish/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/mehtanish/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/mehtanish/DSA/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/mehtanish/DSA/tree/master/0101-symmetric-tree) |
@@ -527,6 +530,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0094-binary-tree-inorder-traversal](https://github.com/mehtanish/DSA/tree/master/0094-binary-tree-inorder-traversal) |
+| [0096-unique-binary-search-trees](https://github.com/mehtanish/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/mehtanish/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0100-same-tree](https://github.com/mehtanish/DSA/tree/master/0100-same-tree) |
 | [0101-symmetric-tree](https://github.com/mehtanish/DSA/tree/master/0101-symmetric-tree) |
@@ -544,6 +548,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 ## Binary Search Tree
 |  |
 | ------- |
+| [0096-unique-binary-search-trees](https://github.com/mehtanish/DSA/tree/master/0096-unique-binary-search-trees) |
 | [0098-validate-binary-search-tree](https://github.com/mehtanish/DSA/tree/master/0098-validate-binary-search-tree) |
 | [0108-convert-sorted-array-to-binary-search-tree](https://github.com/mehtanish/DSA/tree/master/0108-convert-sorted-array-to-binary-search-tree) |
 | [0501-find-mode-in-binary-search-tree](https://github.com/mehtanish/DSA/tree/master/0501-find-mode-in-binary-search-tree) |
