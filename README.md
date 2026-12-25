@@ -56,6 +56,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1351-count-negative-numbers-in-a-sorted-matrix](https://github.com/mehtanish/DSA/tree/master/1351-count-negative-numbers-in-a-sorted-matrix) |
 | [1352-product-of-the-last-k-numbers](https://github.com/mehtanish/DSA/tree/master/1352-product-of-the-last-k-numbers) |
 | [1357-apply-discount-every-n-orders](https://github.com/mehtanish/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mehtanish/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mehtanish/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [1431-kids-with-the-greatest-number-of-candies](https://github.com/mehtanish/DSA/tree/master/1431-kids-with-the-greatest-number-of-candies) |
 | [1470-shuffle-the-array](https://github.com/mehtanish/DSA/tree/master/1470-shuffle-the-array) |
@@ -116,6 +117,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0500-keyboard-row](https://github.com/mehtanish/DSA/tree/master/0500-keyboard-row) |
 | [0645-set-mismatch](https://github.com/mehtanish/DSA/tree/master/0645-set-mismatch) |
 | [1357-apply-discount-every-n-orders](https://github.com/mehtanish/DSA/tree/master/1357-apply-discount-every-n-orders) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mehtanish/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2262-total-appeal-of-a-string](https://github.com/mehtanish/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/mehtanish/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/mehtanish/DSA/tree/master/2404-most-frequent-even-element) |
@@ -277,6 +279,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0506-relative-ranks](https://github.com/mehtanish/DSA/tree/master/0506-relative-ranks) |
 | [0645-set-mismatch](https://github.com/mehtanish/DSA/tree/master/0645-set-mismatch) |
 | [0912-sort-an-array](https://github.com/mehtanish/DSA/tree/master/0912-sort-an-array) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mehtanish/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [1385-find-the-distance-value-between-two-arrays](https://github.com/mehtanish/DSA/tree/master/1385-find-the-distance-value-between-two-arrays) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mehtanish/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2567-minimum-score-by-changing-two-elements](https://github.com/mehtanish/DSA/tree/master/2567-minimum-score-by-changing-two-elements) |
@@ -418,6 +421,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0387-first-unique-character-in-a-string](https://github.com/mehtanish/DSA/tree/master/0387-first-unique-character-in-a-string) |
 | [0912-sort-an-array](https://github.com/mehtanish/DSA/tree/master/0912-sort-an-array) |
 | [1267-count-servers-that-communicate](https://github.com/mehtanish/DSA/tree/master/1267-count-servers-that-communicate) |
+| [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mehtanish/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
 | [2404-most-frequent-even-element](https://github.com/mehtanish/DSA/tree/master/2404-most-frequent-even-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mehtanish/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
