@@ -70,6 +70,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mehtanish/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
 | [1979-find-greatest-common-divisor-of-array](https://github.com/mehtanish/DSA/tree/master/1979-find-greatest-common-divisor-of-array) |
 | [1991-find-the-middle-index-in-array](https://github.com/mehtanish/DSA/tree/master/1991-find-the-middle-index-in-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mehtanish/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2089-find-target-indices-after-sorting-array](https://github.com/mehtanish/DSA/tree/master/2089-find-target-indices-after-sorting-array) |
 | [2097-valid-arrangement-of-pairs](https://github.com/mehtanish/DSA/tree/master/2097-valid-arrangement-of-pairs) |
 | [2104-sum-of-subarray-ranges](https://github.com/mehtanish/DSA/tree/master/2104-sum-of-subarray-ranges) |
@@ -122,6 +123,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0645-set-mismatch](https://github.com/mehtanish/DSA/tree/master/0645-set-mismatch) |
 | [1357-apply-discount-every-n-orders](https://github.com/mehtanish/DSA/tree/master/1357-apply-discount-every-n-orders) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mehtanish/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mehtanish/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2262-total-appeal-of-a-string](https://github.com/mehtanish/DSA/tree/master/2262-total-appeal-of-a-string) |
 | [2295-replace-elements-in-an-array](https://github.com/mehtanish/DSA/tree/master/2295-replace-elements-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/mehtanish/DSA/tree/master/2404-most-frequent-even-element) |
@@ -163,6 +165,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [1768-merge-strings-alternately](https://github.com/mehtanish/DSA/tree/master/1768-merge-strings-alternately) |
 | [1844-replace-all-digits-with-characters](https://github.com/mehtanish/DSA/tree/master/1844-replace-all-digits-with-characters) |
 | [1961-check-if-string-is-a-prefix-of-array](https://github.com/mehtanish/DSA/tree/master/1961-check-if-string-is-a-prefix-of-array) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mehtanish/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2060-check-if-an-original-string-exists-given-two-encoded-strings](https://github.com/mehtanish/DSA/tree/master/2060-check-if-an-original-string-exists-given-two-encoded-strings) |
 | [2124-check-if-all-as-appears-before-all-bs](https://github.com/mehtanish/DSA/tree/master/2124-check-if-all-as-appears-before-all-bs) |
 | [2243-calculate-digit-sum-of-a-string](https://github.com/mehtanish/DSA/tree/master/2243-calculate-digit-sum-of-a-string) |
@@ -432,6 +435,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0912-sort-an-array](https://github.com/mehtanish/DSA/tree/master/0912-sort-an-array) |
 | [1267-count-servers-that-communicate](https://github.com/mehtanish/DSA/tree/master/1267-count-servers-that-communicate) |
 | [1365-how-many-numbers-are-smaller-than-the-current-number](https://github.com/mehtanish/DSA/tree/master/1365-how-many-numbers-are-smaller-than-the-current-number) |
+| [2053-kth-distinct-string-in-an-array](https://github.com/mehtanish/DSA/tree/master/2053-kth-distinct-string-in-an-array) |
 | [2404-most-frequent-even-element](https://github.com/mehtanish/DSA/tree/master/2404-most-frequent-even-element) |
 | [3545-minimum-deletions-for-at-most-k-distinct-characters](https://github.com/mehtanish/DSA/tree/master/3545-minimum-deletions-for-at-most-k-distinct-characters) |
 ## Boyer–Moore Majority Vote Algorithm
